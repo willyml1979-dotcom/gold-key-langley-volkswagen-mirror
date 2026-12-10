@@ -1,7 +1,7 @@
 {
   "dealership": "Gold Key Langley Volkswagen",
-  "generated_at": "2026-11-18T15:56:22",
-  "vehicle_count": 86,
+  "generated_at": "2026-12-10T04:48:03",
+  "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -12,21 +12,9 @@
       "condition": "used"
     },
     {
-      "name": "Volkswagen Jetta 2011 for salein Surrey",
-      "vin": "3VWDX7AJ4BM367526",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/b09ea22986fe.html",
-      "condition": "used"
-    },
-    {
       "name": "Ford Escape 2014 for salein Surrey",
       "vin": "1FMCU9GXXEUB02703",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/03dadf06f437.html",
-      "condition": "used"
-    },
-    {
-      "name": "Dodge Journey 2016 for salein Surrey",
-      "vin": "3C4PDCCG1GT184911",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/ac4b9455e2f0.html",
       "condition": "used"
     },
     {
@@ -36,15 +24,9 @@
       "condition": "used"
     },
     {
-      "name": "Hyundai Tucson 2017 for salein Surrey",
-      "vin": "KM8J3CA4XHU484662",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/4785ab3e90de.html",
-      "condition": "used"
-    },
-    {
-      "name": "Volkswagen Tiguan 2018 for salein Surrey",
-      "vin": "3VV4B7AXXJM075756",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/d8d34609bf84.html",
+      "name": "Volkswagen Jetta 2017 for salein Surrey",
+      "vin": "3VWL17AJ9HM311362",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/17a98afcfdef.html",
       "condition": "used"
     },
     {
@@ -66,21 +48,21 @@
       "condition": "used"
     },
     {
-      "name": "RAM 1500 2021 for salein Surrey",
-      "vin": "1C6RR7LT4MS511109",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/b60ebfef9a01.html",
+      "name": "Volkswagen Atlas 2023 for salein Surrey",
+      "vin": "1V2FR2CA2PC554406",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/beb89cf47f96.html",
       "condition": "used"
     },
     {
-      "name": "Ford Expedition 2023 for salein Surrey",
-      "vin": "1FMJK1M8XPEA66584",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/2118a649bc11.html",
+      "name": "Volkswagen Atlas Cross Sport 2023 for salein Surrey",
+      "vin": "1V2FE2CA5PC215862",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/3ecc71fc9fd9.html",
       "condition": "used"
     },
     {
-      "name": "Volkswagen Golf R 2023 for salein Surrey",
-      "vin": "WVWLB7CD4PW183473",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/9394ce7d8dea.html",
+      "name": "Volkswagen Taos 2023 for salein Surrey",
+      "vin": "3VVEX7B28PM379945",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/510d58e4fbbd.html",
       "condition": "used"
     },
     {
@@ -97,13 +79,13 @@
     },
     {
       "name": "Volkswagen Taos 2024 for salein Surrey",
-      "vin": "3VVSX7B2XRM034826",
+      "vin": "3VVUX7B27RM121558",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/84cc9f1427e2.html",
       "condition": "used"
     },
     {
       "name": "Volkswagen Tiguan 2024 for salein Surrey",
-      "vin": "3VVMB7AX9RM068860",
+      "vin": "3VVFB7AX0RM023055",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/8a8e57cd16be.html",
       "condition": "used"
     },
@@ -168,30 +150,48 @@
       "condition": "new"
     },
     {
-      "name": "2011 Volkswagen Jetta Comfortline 2.5 6spin Surrey",
-      "vin": "3VWDX7AJ4BM367526",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/097bac4be49a.html",
-      "year": 2011,
+      "name": "2017 Volkswagen Jetta Highline 1.8t 6sp Atin Surrey",
+      "vin": "3VWL17AJ9HM311362",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/c26e246fac70.html",
+      "year": 2017,
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "used"
     },
     {
-      "name": "2018 Volkswagen Tiguan Highline 2.0t 8sp Atin Surrey",
-      "vin": "3VV4B7AXXJM075756",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/35b1c0cff729.html",
-      "year": 2018,
+      "name": "2023 Volkswagen Atlas Execline 3.6l 8sp Atin Surrey",
+      "vin": "1V2FR2CA2PC554406",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/453793a1ca69.html",
+      "year": 2023,
       "make": "Volkswagen",
-      "model": "Tiguan",
+      "model": "Atlas",
       "condition": "used"
     },
     {
-      "name": "2023 Volkswagen Golf R 2.0 T 20th Annivin Surrey",
-      "vin": "WVWLB7CD4PW183473",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/454bad448717.html",
+      "name": "2023 Volkswagen Taos Highline 1.5t 7sp Atin Surrey",
+      "vin": "3VV4X7B25PM365254",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/0b9a9038532e.html",
       "year": 2023,
       "make": "Volkswagen",
-      "model": "Golf R",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Volkswagen Taos Comfortline 1.5t 8spin Surrey",
+      "vin": "3VVEX7B28PM379945",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/047a94e6e1a3.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Volkswagen Taos Comfortline 1.5t 7spin Surrey",
+      "vin": "3VVVX7B27PM380620",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/a6f1914f05dc.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Taos",
       "condition": "used"
     },
     {
@@ -204,12 +204,21 @@
       "condition": "used"
     },
     {
-      "name": "2024 Volkswagen Atlas Cross Sport Execline 2.0 Tsiin Surrey",
-      "vin": "1V2FE2CAXRC224124",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/17e91478ee30.html",
+      "name": "2024 Volkswagen Taos Comfortline 1.5t 7spin Surrey",
+      "vin": "3VVLX7B2XRM086624",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/67ad8cde1bb7.html",
       "year": 2024,
       "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Volkswagen Taos Comfortline 1.5t 7spin Surrey",
+      "vin": "3VVUX7B27RM121558",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/06737b990eb1.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Taos",
       "condition": "used"
     },
     {
@@ -225,6 +234,15 @@
       "name": "2024 Volkswagen Tiguan Comfortline 2.0t 8spin Surrey",
       "vin": "3VVMB7AX9RM068860",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/34b15504a714.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Volkswagen Tiguan Trendline 2.0t 8spin Surrey",
+      "vin": "3VVFB7AX0RM023055",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/8c86610d643e.html",
       "year": 2024,
       "make": "Volkswagen",
       "model": "Tiguan",
@@ -249,12 +267,102 @@
       "condition": "new"
     },
     {
-      "name": "2025 Volkswagen Golf R DSGin Surrey",
-      "vin": "WVWCB7CD1SW240771",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/fb21fc1054b3.html",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B23SM017926",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/f83bcd6e4c3c.html",
       "year": 2025,
       "make": "Volkswagen",
-      "model": "Golf R",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Highline 4motionin Surrey",
+      "vin": "3VV4C7B27SM020327",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/d9c233c2aeef.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B22SM024026",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/c79b3d52ac20.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B27SM025866",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/a2972386e959.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B27SM025866",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/6fd24f3c4d5d.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B29SM024489",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/ad11f6110a24.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B23SM027338",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/5adfa1f6618e.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B2XSM027269",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/82d3eacfecb4.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B28SM028310",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/d8cba2d54c2f.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUC7B25SM024926",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/2ef7db0e1360.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVVC7B27SM080726",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/09a316256c3c.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
       "condition": "used"
     },
     {
@@ -267,9 +375,18 @@
       "condition": "used"
     },
     {
-      "name": "2025 Volkswagen Tiguan Comfortline 4motionin Surrey",
-      "vin": "3VVMR7RM8SM050488",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/001ebba1e76a.html",
+      "name": "2025 Volkswagen Tiguan Trendline 4motionin Surrey",
+      "vin": "3VVBR7RM0SM025446",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/8e8ef6ed33ea.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Tiguan Trendline 4motionin Surrey",
+      "vin": "3VVBR7RM6SM042512",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/3565241c4412.html",
       "year": 2025,
       "make": "Volkswagen",
       "model": "Tiguan",
@@ -364,24 +481,6 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Taos Highline 4motionin Surrey",
-      "vin": "3VV4C7B22TM005011",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/cf8cc22cd04c.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline R-Linein Surrey",
-      "vin": "3VVGR7RM3TM037789",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/used/09d5d260ac4c.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used"
     },
     {
       "name": "2026 Volkswagen Atlasin Surrey",
