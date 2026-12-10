@@ -1,7 +1,7 @@
 {
   "dealership": "Gold Key Langley Volkswagen",
-  "generated_at": "2026-12-10T04:48:03",
-  "vehicle_count": 96,
+  "generated_at": "2026-12-10T04:52:37",
+  "vehicle_count": 102,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -249,7 +249,7 @@
       "condition": "used"
     },
     {
-      "name": "New 2024 Volkswagen Taos Comfortline 1.5t 7spin Surrey",
+      "name": "2024 Volkswagen Taos Comfortline 1.5t 7spin Surrey",
       "vin": "3VVLX7B2XRM086624",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/1ca1e0e35e8d.html",
       "year": 2024,
@@ -411,7 +411,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
       "vin": "3VVUC7B27SM025866",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/831cc943c2a7.html",
       "year": 2025,
@@ -420,7 +420,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
       "vin": "3VVUC7B27SM025866",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/380071a3d0cc.html",
       "year": 2025,
@@ -429,7 +429,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
       "vin": "3VVUC7B29SM024489",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/9d9c908ba57d.html",
       "year": 2025,
@@ -438,7 +438,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
       "vin": "3VVUC7B2XSM027269",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/dff4110cb52c.html",
       "year": 2025,
@@ -447,7 +447,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Comfortline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Comfortline 4motionin Surrey",
       "vin": "3VVUC7B28SM028310",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/064dbdcde438.html",
       "year": 2025,
@@ -456,7 +456,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Taos Highline 4motionin Surrey",
+      "name": "2025 Volkswagen Taos Highline 4motionin Surrey",
       "vin": "3VV4C7B25SM068375",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/756c254848be.html",
       "year": 2025,
@@ -474,7 +474,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2025 Volkswagen Tiguan Trendline 4motionin Surrey",
+      "name": "2025 Volkswagen Tiguan Trendline 4motionin Surrey",
       "vin": "3VVBR7RM6SM042512",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/48810b3c33f1.html",
       "year": 2025,
@@ -614,18 +614,18 @@
       "condition": "new"
     },
     {
-      "name": "New 2026 Volkswagen Jetta Trendline Autoin Surrey",
-      "vin": "3VWCW7BU5TM064876",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/db44d3bba48a.html",
+      "name": "2026 Volkswagen Taos Trendline 4motion demoin Surrey",
+      "vin": "3VV8C7B22TM045607",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/3e05eac03376.html",
       "year": 2026,
       "make": "Volkswagen",
-      "model": "Jetta",
+      "model": "Taos",
       "condition": "new"
     },
     {
-      "name": "New 2026 Volkswagen Taos Trendline 4motionin Surrey",
-      "vin": "3VV8C7B22TM045607",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/3e05eac03376.html",
+      "name": "New 2026 Volkswagen Taos Comfortline Blackin Surrey",
+      "vin": "3VV2C7B23TM053995",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/ed809363d3f7.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Taos",
@@ -638,6 +638,15 @@
       "year": 2026,
       "make": "Volkswagen",
       "model": "Taos",
+      "condition": "new"
+    },
+    {
+      "name": "New 2026 Volkswagen Tiguan Trendline 4motionin Surrey",
+      "vin": "3VVBR7RM9TM150706",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/cb1e166f8a24.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
       "condition": "new"
     },
     {
@@ -683,6 +692,24 @@
       "condition": "new",
       "price": 32880.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen GLI Sedanin Surrey",
+      "vin": "3VW2M7BU9VM008637",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/0986bb5e7fb9.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "GLI Sedanin Surrey",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen GLI Sedanin Surrey",
+      "vin": "3VW2M7BUXVM021994",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/732d9f34291b.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "GLI Sedanin Surrey",
+      "condition": "new"
     },
     {
       "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Surrey",
@@ -817,6 +844,33 @@
       "year": 2027,
       "make": "Volkswagen",
       "model": "Jetta",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Surrey",
+      "vin": "3VWSW7BU7VM024183",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/c6a748958466.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline 4motionin Surrey",
+      "vin": "3VVUD7B26VM001480",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/8ec7b684db4b.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Trendline 4motionin Surrey",
+      "vin": "3VV8D7B20VM032760",
+      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/06fa9e6252f2.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
       "condition": "new"
     }
   ]
