@@ -1,7 +1,7 @@
 {
   "dealership": "Gold Key Langley Volkswagen",
-  "generated_at": "2026-12-11T01:37:37",
-  "vehicle_count": 102,
+  "generated_at": "2026-12-11T01:41:40",
+  "vehicle_count": 100,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -93,12 +93,6 @@
       "name": "Jeep Grand Cherokee 2011 for salein Surrey",
       "vin": "1J4RR5GG0BC546855",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/b82b091f8993.html",
-      "condition": "new"
-    },
-    {
-      "name": "Volkswagen Jetta 2011 for salein Surrey",
-      "vin": "3VWDX7AJ4BM367526",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/b09ea22986fe.html",
       "condition": "new"
     },
     {
@@ -632,7 +626,7 @@
       "condition": "new"
     },
     {
-      "name": "New 2026 Volkswagen Taos Trendline 4motionin Surrey",
+      "name": "2026 Volkswagen Taos Trendline 4motion demoin Surrey",
       "vin": "3VV8C7B28TM059043",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/b1e7b2c3b801.html",
       "year": 2026,
@@ -715,15 +709,6 @@
       "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Surrey",
       "vin": "3VWSW7BU6VM000375",
       "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/2677b80ecae5.html",
-      "year": 2027,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new"
-    },
-    {
-      "name": "New 2027 Volkswagen Jetta Comfortline Sedanin Surrey",
-      "vin": "3VWSW7BU0VM000727",
-      "url": "https://willyml1979-dotcom.github.io/gold-key-langley-volkswagen-mirror/new/99259557aa1c.html",
       "year": 2027,
       "make": "Volkswagen",
       "model": "Jetta",
